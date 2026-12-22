@@ -1,0 +1,21 @@
+{
+  "title": "NASA JPL DE442 vs Swiss Ephemeris, 1900-2035",
+  "subtitle": "870 planetary longitudes compared: median gap 0.17 arcseconds",
+  "id": "KAGGLE_USERNAME/de442-vs-swiss-ephemeris",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "astronomy",
+    "earth and nature"
+  ],
+  "resources": [
+    {
+      "path": "shymea-de442-vs-swiss-ephemeris-2026-09-06.csv",
+      "description": "870 rows: 87 moments from 1900 to 2035 x 10 bodies (Sun to Pluto). DE442 longitude, Swiss Ephemeris longitude (degrees, tropical) and the difference in arcseconds."
+    }
+  ],
+  "description": "Shymea compared 870 planetary positions from NASA JPL's DE442 ephemeris with the Swiss Ephemeris, the engine most astrology software uses.\n\n**Result:** the median difference is **0.17 arcseconds**. In all 870 comparisons, the two never disagreed about a zodiac sign or a whole degree.\n\nFull write-up: https://www.shymea.com/research/ephemeris-accuracy/\n\n## The file\n\n`shymea-de442-vs-swiss-ephemeris-2026-09-06.csv` has 870 rows: 87 moments between 20 March 1900 and 7 November 2035, with ten bodies at each moment (Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto).\n\n| Column | Meaning |\n|---|---|\n| `utc_instant` | The moment, in UTC (ISO 8601) |\n| `body` | Sun, Moon or planet |\n| `shymea_de442_longitude_deg` | Longitude from NASA JPL DE442, in degrees (0–360, tropical zodiac) |\n| `swiss_ephemeris_longitude_deg` | Longitude from the Swiss Ephemeris, in degrees |\n| `difference_arcsec` | The gap between the two, in arcseconds |\n\nLongitudes are apparent geocentric ecliptic longitudes of date, the positions a Western astrology chart shows. Divide by 30 to get the sign: 0 = Aries, 1 = Taurus, and so on up to 11 = Pisces.\n\n## Results by body\n\n| Body | Median gap (″) | Largest gap (″) |\n|---|---|---|\n| Sun | 0.08 | 1.80 |\n| Moon | 1.94 | 26.73 |\n| Mercury | 0.15 | 3.28 |\n| Venus | 0.16 | 2.09 |\n| Mars | 0.16 | 1.40 |\n| Jupiter | 0.15 | 0.69 |\n| Saturn | 0.11 | 0.42 |\n| Uranus | 0.09 | 0.34 |\n| Neptune | 0.12 | 0.75 |\n| Pluto | 0.27 | 0.77 |\n| **All 870** | **0.17** | **26.73** |\n\nThe Moon moves fastest, so it shows the largest gaps. Its largest gaps fall in 1900–1905; from 1950 on, the Moon never differs by more than 7.6″. Even the largest gap is less than 1/130 of a degree.\n\n## What this does and does not show\n\n- It shows that a chart computed from DE442 and a chart computed from the Swiss Ephemeris put every body in the same sign and degree for every moment tested.\n- It does not cover house cusps, which depend on the house system and the birth place.\n- It compares two ephemerides with each other. It does not say which one is closer to the true sky, and it says nothing about whether astrology works.\n\n## Licence and credit\n\n[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the data, including for commercial use. **Credit is required.** Please use:\n\n> Data: Shymea, DE442 vs Swiss Ephemeris comparison, https://www.shymea.com/research/ephemeris-accuracy/ (CC BY 4.0)\n\n## About Shymea\n\n[Shymea](https://www.shymea.com/) is a Western astrology app that computes every chart from NASA JPL's DE442.\n"
+}

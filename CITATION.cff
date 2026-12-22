@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit it as below (CC BY 4.0)."
+type: dataset
+title: "NASA JPL DE442 vs Swiss Ephemeris: 870 planetary positions, 1900–2035"
+authors:
+  - name: "Shymea"
+    website: "https://www.shymea.com/"
+date-released: 2026-09-06
+license: CC-BY-4.0
+url: "https://www.shymea.com/research/ephemeris-accuracy/"
+keywords:
+  - ephemeris
+  - astronomy
+  - astrology
+  - JPL DE442
+  - Swiss Ephemeris
